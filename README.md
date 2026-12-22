@@ -91,11 +91,11 @@ Sample insights:
 The Excel dashboard has a **Reconciliation** sheet that compares its KPIs with the database results.
 
 ## Screenshots
-![Executive Overview](screenshots/executive_overview.png)
-![Attendance](screenshots/attendance.png)
-![Academic](screenshots/academic.png)
-![Risk](screenshots/risk.png)
-![Roadmap](screenshots/roadmap.png)
+![Executive Overview](screenshot/executive_overview.png)
+![Attendance](screenshot/attendance.png)
+![Academic](screenshot/academic.png)
+![Risk](screenshot/risk.png)
+![Roadmap](screenshot/roadmap.png)
 
 ## Known limitations
 - Data is synthetic, and some patterns (such as lower attendance in later months) come from how it was generated.
