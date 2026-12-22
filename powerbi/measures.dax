@@ -1,0 +1,32 @@
+// Calendar: Modeling > New table
+Calendar = ADDCOLUMNS(CALENDAR(MIN(Student[enrollment_date]), MAX(Attendance[att_date])),
+    "Month", FORMAT([Date], "MMM YYYY"), "MonthSort", YEAR([Date])*100 + MONTH([Date]))
+
+// Calculated columns on Student
+Attendance Band = SWITCH(TRUE(), Student[attendance_pct] >= 95, "95-100", Student[attendance_pct] >= 85, "85-<95", "Below 85")
+
+// Measures: add one at a time with New measure
+Total Students = DISTINCTCOUNT(Student[student_id])
+Active Students = CALCULATE([Total Students], Student[learning_status] = "Active")
+Total Attendance = COUNTROWS(Attendance)
+Present Days = SUM(Attendance[present])
+Absent Days = [Total Attendance] - [Present Days]
+Attendance Percentage = DIVIDE([Present Days], [Total Attendance], 0) * 100
+Average MCQ Score = AVERAGEX(VALUES(Student[student_id]), CALCULATE(AVERAGE(Assessments[percentage])))
+Highest Score = MAX(Assessments[percentage])
+Lowest Score = MIN(Assessments[percentage])
+Failure Rate = DIVIDE(CALCULATE(COUNTROWS(Assessments), Assessments[percentage] < 75), COUNTROWS(Assessments)) * 100
+Students At Risk = CALCULATE([Total Students], Student[risk_category] IN {"High Risk", "Critical Risk"}) + 0
+High Risk Students = CALCULATE([Total Students], Student[risk_category] = "High Risk") + 0
+Critical Risk Students = CALCULATE([Total Students], Student[risk_category] = "Critical Risk") + 0
+Course Completion Rate = DIVIDE(CALCULATE([Total Students], Student[learning_status] = "Completed"), [Total Students], 0) * 100
+Module Completion Rate = DIVIDE(CALCULATE(COUNTROWS(Progress), Progress[status] = "Completed"), COUNTROWS(Progress), 0) * 100
+Drop-off Rate = DIVIDE(CALCULATE([Total Students], Student[learning_status] = "Inactive"), [Total Students], 0) * 100
+Attendance Eligible Students = CALCULATE([Total Students], Student[attendance_pct] >= 95)
+Assessment Eligible Students = CALCULATE([Total Students], Student[latest_score] >= 75)
+Eligible Students = CALCULATE([Total Students], Student[attendance_pct] >= 95, Student[latest_score] >= 75)
+Attendance Eligible % = DIVIDE([Attendance Eligible Students], [Total Students]) * 100
+Reassessment Students = CALCULATE([Total Students], FILTER(Student, NOT ISBLANK(Student[latest_score]) && Student[latest_score] < 75))
+Completed Modules = CALCULATE(COUNTROWS(Progress), Progress[status] = "Completed")
+Pending Modules = CALCULATE(COUNTROWS(Progress), Progress[status] = "In Progress")
+Locked Modules = CALCULATE(COUNTROWS(Progress), Progress[status] = "Locked")

@@ -1,0 +1,479 @@
+student_id,module_id,module_no,unlock_next,reason
+1,4,4,False,Attendance 75.6% < 95%: improve attendance; Score 55% < 75%: retake assessment
+2,13,3,False,Attendance 50.0% < 95%: improve attendance; Score 55% < 75%: retake assessment
+3,27,7,False,Attendance 78.9% < 95%: improve attendance; Score 65% < 75%: retake assessment
+4,33,3,True,Eligible
+5,44,4,False,Attendance 51.1% < 95%: improve attendance; Score 70% < 75%: retake assessment
+6,56,6,False,Attendance 90.0% < 95%: improve attendance; Score 65% < 75%: retake assessment
+7,65,5,False,Attendance 91.1% < 95%: improve attendance
+8,75,5,False,Attendance 85.6% < 95%: improve attendance; Score 70% < 75%: retake assessment
+9,6,6,True,Eligible
+10,16,6,False,Attendance 86.7% < 95%: improve attendance
+11,26,6,False,Attendance 92.2% < 95%: improve attendance; Score 50% < 75%: retake assessment
+12,34,4,False,Attendance 92.2% < 95%: improve attendance
+13,46,6,False,Attendance 91.1% < 95%: improve attendance
+14,57,7,True,Eligible
+15,69,9,False,Attendance 85.6% < 95%: improve attendance
+16,79,9,True,Eligible
+17,3,3,False,Attendance 87.8% < 95%: improve attendance
+18,13,3,False,Attendance 63.3% < 95%: improve attendance; Score 65% < 75%: retake assessment
+19,27,7,False,Attendance 94.4% < 95%: improve attendance; Score 70% < 75%: retake assessment
+21,47,7,False,Score 70% < 75%: retake assessment
+22,54,4,False,Attendance 94.4% < 95%: improve attendance; Score 55% < 75%: retake assessment
+23,66,6,False,Attendance 93.3% < 95%: improve attendance
+25,5,5,True,Eligible
+26,19,9,False,Attendance 80.0% < 95%: improve attendance; Score 70% < 75%: retake assessment
+27,24,4,True,Eligible
+28,39,9,True,Eligible
+29,46,6,False,Attendance 91.1% < 95%: improve attendance; Score 70% < 75%: retake assessment
+30,56,6,False,Score 70% < 75%: retake assessment
+31,64,4,True,Eligible
+32,74,4,False,Score 70% < 75%: retake assessment
+33,7,7,False,Attendance 58.9% < 95%: improve attendance; Score 55% < 75%: retake assessment
+34,14,4,True,Eligible
+35,29,9,False,Attendance 94.4% < 95%: improve attendance
+37,44,4,False,Attendance 58.9% < 95%: improve attendance; Score 65% < 75%: retake assessment
+38,55,5,True,Eligible
+39,64,4,False,Attendance 94.4% < 95%: improve attendance
+40,75,5,False,Attendance 87.8% < 95%: improve attendance; Score 70% < 75%: retake assessment
+41,6,6,True,Eligible
+42,13,3,False,Attendance 92.2% < 95%: improve attendance; Score 65% < 75%: retake assessment
+43,28,8,True,Eligible
+44,36,6,True,Eligible
+45,48,8,False,Attendance 93.3% < 95%: improve attendance
+46,54,4,True,Eligible
+47,69,9,False,Score 70% < 75%: retake assessment
+48,74,4,False,Attendance 94.4% < 95%: improve attendance; Score 60% < 75%: retake assessment
+49,8,8,False,Attendance 94.4% < 95%: improve attendance; Score 70% < 75%: retake assessment
+50,15,5,False,Score 55% < 75%: retake assessment
+51,26,6,False,Score 65% < 75%: retake assessment
+52,35,5,True,Eligible
+53,49,9,False,Score 45% < 75%: retake assessment
+55,66,6,False,Score 65% < 75%: retake assessment
+56,77,7,False,Score 70% < 75%: retake assessment
+57,4,4,True,Eligible
+58,17,7,True,Eligible
+59,28,8,True,Eligible
+60,33,3,True,Eligible
+61,48,8,True,Eligible
+62,57,7,True,Eligible
+63,66,6,False,Attendance 56.7% < 95%: improve attendance; Score 70% < 75%: retake assessment
+64,79,9,True,Eligible
+65,3,3,False,Attendance 80.0% < 95%: improve attendance; Score 70% < 75%: retake assessment
+66,15,5,False,Attendance 62.2% < 95%: improve attendance; Score 70% < 75%: retake assessment
+67,27,7,False,Attendance 94.4% < 95%: improve attendance
+68,39,9,True,Eligible
+69,49,9,True,Eligible
+70,58,8,True,Eligible
+71,69,9,False,Attendance 92.2% < 95%: improve attendance; Score 70% < 75%: retake assessment
+72,78,8,False,Attendance 94.4% < 95%: improve attendance; Score 70% < 75%: retake assessment
+73,5,5,False,Attendance 92.2% < 95%: improve attendance; Score 60% < 75%: retake assessment
+74,13,3,False,Attendance 93.3% < 95%: improve attendance
+75,28,8,False,Attendance 47.8% < 95%: improve attendance; Score 65% < 75%: retake assessment
+76,38,8,False,Attendance 86.7% < 95%: improve attendance
+77,46,6,True,Eligible
+78,56,6,False,Attendance 85.6% < 95%: improve attendance; Score 55% < 75%: retake assessment
+79,67,7,True,Eligible
+80,79,9,False,Attendance 85.6% < 95%: improve attendance
+81,8,8,False,Attendance 80.0% < 95%: improve attendance; Score 65% < 75%: retake assessment
+82,18,8,True,Eligible
+83,26,6,True,Eligible
+84,33,3,True,Eligible
+86,55,5,True,Eligible
+87,65,5,False,Attendance 91.1% < 95%: improve attendance
+88,77,7,False,Attendance 94.4% < 95%: improve attendance; Score 60% < 75%: retake assessment
+89,4,4,True,Eligible
+90,15,5,True,Eligible
+91,25,5,False,Attendance 88.9% < 95%: improve attendance
+92,34,4,False,Score 70% < 75%: retake assessment
+93,43,3,False,Attendance 55.6% < 95%: improve attendance; Score 60% < 75%: retake assessment
+94,54,4,False,Attendance 91.1% < 95%: improve attendance
+95,67,7,False,Attendance 93.3% < 95%: improve attendance; Score 70% < 75%: retake assessment
+96,76,6,False,Attendance 42.2% < 95%: improve attendance; Score 60% < 75%: retake assessment
+97,9,9,True,Eligible
+98,13,3,True,Eligible
+99,26,6,False,Attendance 91.1% < 95%: improve attendance
+101,49,9,True,Eligible
+102,55,5,False,Attendance 94.4% < 95%: improve attendance
+103,68,8,True,Eligible
+104,78,8,True,Eligible
+105,9,9,False,Attendance 84.4% < 95%: improve attendance
+106,16,6,False,Attendance 92.2% < 95%: improve attendance
+107,27,7,False,Attendance 91.1% < 95%: improve attendance
+108,39,9,False,Attendance 61.1% < 95%: improve attendance; Score 60% < 75%: retake assessment
+109,47,7,False,Score 60% < 75%: retake assessment
+110,55,5,False,Score 70% < 75%: retake assessment
+111,65,5,True,Eligible
+112,75,5,False,Attendance 93.3% < 95%: improve attendance
+113,9,9,False,Attendance 76.7% < 95%: improve attendance; Score 70% < 75%: retake assessment
+114,14,4,False,Attendance 94.4% < 95%: improve attendance
+115,27,7,False,Attendance 92.2% < 95%: improve attendance; Score 60% < 75%: retake assessment
+116,39,9,False,Attendance 94.4% < 95%: improve attendance
+117,45,5,False,Attendance 92.2% < 95%: improve attendance
+119,66,6,False,Attendance 80.0% < 95%: improve attendance
+120,76,6,True,Eligible
+121,9,9,False,Attendance 92.2% < 95%: improve attendance
+122,16,6,False,Score 60% < 75%: retake assessment
+123,25,5,True,Eligible
+124,36,6,False,Attendance 75.6% < 95%: improve attendance; Score 65% < 75%: retake assessment
+125,47,7,False,Attendance 74.4% < 95%: improve attendance; Score 70% < 75%: retake assessment
+126,56,6,True,Eligible
+127,63,3,True,Eligible
+128,73,3,True,Eligible
+129,5,5,True,Eligible
+130,17,7,True,Eligible
+131,24,4,False,Attendance 88.9% < 95%: improve attendance; Score 50% < 75%: retake assessment
+132,39,9,True,Eligible
+133,46,6,True,Eligible
+134,54,4,False,Attendance 88.9% < 95%: improve attendance; Score 65% < 75%: retake assessment
+135,69,9,True,Eligible
+136,75,5,False,Attendance 80.0% < 95%: improve attendance; Score 40% < 75%: retake assessment
+137,5,5,True,Eligible
+138,15,5,False,Attendance 91.1% < 95%: improve attendance
+139,25,5,False,Attendance 73.3% < 95%: improve attendance; Score 55% < 75%: retake assessment
+140,34,4,False,Attendance 48.9% < 95%: improve attendance; Score 60% < 75%: retake assessment
+141,47,7,False,Score 65% < 75%: retake assessment
+142,57,7,True,Eligible
+143,63,3,True,Eligible
+144,79,9,False,Attendance 92.2% < 95%: improve attendance
+145,9,9,True,Eligible
+146,14,4,True,Eligible
+147,23,3,True,Eligible
+148,36,6,False,Attendance 88.9% < 95%: improve attendance; Score 65% < 75%: retake assessment
+149,49,9,False,Attendance 68.9% < 95%: improve attendance
+150,57,7,False,Attendance 61.1% < 95%: improve attendance; Score 55% < 75%: retake assessment
+151,64,4,True,Eligible
+152,77,7,True,Eligible
+153,6,6,False,Attendance 86.7% < 95%: improve attendance; Score 40% < 75%: retake assessment
+154,19,9,True,Eligible
+155,29,9,True,Eligible
+157,46,6,False,Score 65% < 75%: retake assessment
+158,54,4,False,Attendance 52.2% < 95%: improve attendance; Score 45% < 75%: retake assessment
+160,73,3,True,Eligible
+161,6,6,False,Attendance 92.2% < 95%: improve attendance; Score 65% < 75%: retake assessment
+162,16,6,True,Eligible
+163,29,9,True,Eligible
+164,36,6,False,Attendance 44.4% < 95%: improve attendance; Score 65% < 75%: retake assessment
+165,48,8,False,Attendance 93.3% < 95%: improve attendance
+166,57,7,False,Attendance 91.1% < 95%: improve attendance
+167,68,8,False,Attendance 66.7% < 95%: improve attendance; Score 65% < 75%: retake assessment
+169,3,3,False,Attendance 80.0% < 95%: improve attendance; Score 50% < 75%: retake assessment
+170,14,4,False,Attendance 53.3% < 95%: improve attendance; Score 50% < 75%: retake assessment
+171,26,6,False,Attendance 51.1% < 95%: improve attendance; Score 65% < 75%: retake assessment
+173,44,4,False,Attendance 94.4% < 95%: improve attendance; Score 55% < 75%: retake assessment
+174,55,5,True,Eligible
+175,68,8,False,Attendance 76.7% < 95%: improve attendance; Score 50% < 75%: retake assessment
+176,77,7,True,Eligible
+177,5,5,False,Attendance 82.2% < 95%: improve attendance
+178,15,5,False,Attendance 94.4% < 95%: improve attendance
+179,23,3,False,Attendance 88.9% < 95%: improve attendance
+180,39,9,False,Score 65% < 75%: retake assessment
+181,43,3,False,Attendance 82.2% < 95%: improve attendance; Score 45% < 75%: retake assessment
+182,57,7,False,Attendance 66.7% < 95%: improve attendance; Score 70% < 75%: retake assessment
+183,65,5,True,Eligible
+184,78,8,True,Eligible
+185,7,7,False,Attendance 88.9% < 95%: improve attendance
+186,15,5,True,Eligible
+187,27,7,False,Attendance 76.7% < 95%: improve attendance; Score 70% < 75%: retake assessment
+188,37,7,False,Attendance 84.4% < 95%: improve attendance; Score 35% < 75%: retake assessment
+189,48,8,False,Score 65% < 75%: retake assessment
+190,53,3,True,Eligible
+191,65,5,False,Attendance 72.2% < 95%: improve attendance; Score 65% < 75%: retake assessment
+192,79,9,False,Attendance 70.0% < 95%: improve attendance; Score 60% < 75%: retake assessment
+193,7,7,True,Eligible
+194,14,4,True,Eligible
+195,23,3,True,Eligible
+196,39,9,False,Attendance 73.3% < 95%: improve attendance; Score 65% < 75%: retake assessment
+197,47,7,True,Eligible
+198,57,7,True,Eligible
+199,69,9,False,Attendance 82.2% < 95%: improve attendance; Score 65% < 75%: retake assessment
+200,76,6,True,Eligible
+202,17,7,True,Eligible
+203,29,9,True,Eligible
+204,39,9,True,Eligible
+205,43,3,False,Attendance 92.2% < 95%: improve attendance
+206,53,3,True,Eligible
+207,69,9,True,Eligible
+208,78,8,False,Attendance 90.0% < 95%: improve attendance
+209,9,9,False,Attendance 51.1% < 95%: improve attendance; Score 70% < 75%: retake assessment
+210,13,3,False,Attendance 73.3% < 95%: improve attendance; Score 65% < 75%: retake assessment
+211,28,8,True,Eligible
+212,33,3,True,Eligible
+213,44,4,True,Eligible
+214,53,3,False,Attendance 60.0% < 95%: improve attendance; Score 65% < 75%: retake assessment
+215,66,6,False,Attendance 92.2% < 95%: improve attendance; Score 65% < 75%: retake assessment
+216,74,4,False,Score 70% < 75%: retake assessment
+217,3,3,False,Score 60% < 75%: retake assessment
+218,19,9,False,Attendance 85.6% < 95%: improve attendance
+219,26,6,False,Attendance 94.4% < 95%: improve attendance
+220,34,4,True,Eligible
+221,48,8,True,Eligible
+222,54,4,False,Attendance 92.2% < 95%: improve attendance; Score 65% < 75%: retake assessment
+223,63,3,True,Eligible
+224,76,6,False,Attendance 94.4% < 95%: improve attendance
+225,4,4,False,Attendance 48.9% < 95%: improve attendance; Score 55% < 75%: retake assessment
+226,18,8,True,Eligible
+227,26,6,False,Attendance 57.8% < 95%: improve attendance; Score 45% < 75%: retake assessment
+228,38,8,True,Eligible
+229,43,3,False,Attendance 61.1% < 95%: improve attendance; Score 60% < 75%: retake assessment
+230,57,7,True,Eligible
+231,63,3,False,Attendance 93.3% < 95%: improve attendance
+232,74,4,False,Attendance 83.3% < 95%: improve attendance; Score 65% < 75%: retake assessment
+233,7,7,False,Attendance 92.2% < 95%: improve attendance
+234,17,7,True,Eligible
+235,23,3,False,Attendance 85.6% < 95%: improve attendance; Score 65% < 75%: retake assessment
+236,34,4,False,Attendance 92.2% < 95%: improve attendance
+237,46,6,False,Attendance 81.1% < 95%: improve attendance; Score 60% < 75%: retake assessment
+238,58,8,False,Score 70% < 75%: retake assessment
+240,77,7,True,Eligible
+241,9,9,True,Eligible
+242,16,6,True,Eligible
+243,26,6,False,Attendance 93.3% < 95%: improve attendance
+244,37,7,True,Eligible
+246,59,9,False,Score 65% < 75%: retake assessment
+247,69,9,True,Eligible
+248,74,4,True,Eligible
+250,18,8,True,Eligible
+251,24,4,True,Eligible
+252,33,3,True,Eligible
+253,48,8,True,Eligible
+254,58,8,True,Eligible
+255,67,7,True,Eligible
+257,4,4,False,Score 65% < 75%: retake assessment
+258,15,5,True,Eligible
+259,25,5,True,Eligible
+260,38,8,True,Eligible
+261,47,7,True,Eligible
+262,58,8,False,Attendance 94.4% < 95%: improve attendance; Score 55% < 75%: retake assessment
+263,68,8,False,Attendance 93.3% < 95%: improve attendance
+264,78,8,True,Eligible
+265,8,8,False,Attendance 58.9% < 95%: improve attendance; Score 70% < 75%: retake assessment
+266,19,9,True,Eligible
+267,26,6,False,Attendance 94.4% < 95%: improve attendance; Score 65% < 75%: retake assessment
+268,35,5,True,Eligible
+269,49,9,True,Eligible
+270,56,6,True,Eligible
+271,67,7,False,Score 65% < 75%: retake assessment
+272,79,9,True,Eligible
+273,7,7,True,Eligible
+274,17,7,True,Eligible
+275,27,7,True,Eligible
+276,39,9,True,Eligible
+277,49,9,False,Attendance 90.0% < 95%: improve attendance
+278,59,9,False,Attendance 90.0% < 95%: improve attendance; Score 60% < 75%: retake assessment
+280,74,4,False,Attendance 90.0% < 95%: improve attendance
+281,4,4,False,Attendance 51.1% < 95%: improve attendance; Score 40% < 75%: retake assessment
+282,14,4,False,Score 55% < 75%: retake assessment
+283,23,3,True,Eligible
+284,37,7,False,Attendance 47.8% < 95%: improve attendance; Score 50% < 75%: retake assessment
+285,43,3,False,Attendance 72.2% < 95%: improve attendance; Score 30% < 75%: retake assessment
+286,55,5,True,Eligible
+287,69,9,False,Score 70% < 75%: retake assessment
+288,77,7,True,Eligible
+289,8,8,True,Eligible
+290,17,7,False,Score 70% < 75%: retake assessment
+291,27,7,False,Attendance 90.0% < 95%: improve attendance
+292,38,8,True,Eligible
+293,43,3,True,Eligible
+294,54,4,True,Eligible
+295,69,9,False,Attendance 93.3% < 95%: improve attendance; Score 60% < 75%: retake assessment
+296,77,7,False,Attendance 62.2% < 95%: improve attendance; Score 65% < 75%: retake assessment
+297,3,3,True,Eligible
+298,19,9,True,Eligible
+299,23,3,True,Eligible
+300,34,4,False,Attendance 60.0% < 95%: improve attendance; Score 60% < 75%: retake assessment
+301,44,4,True,Eligible
+302,53,3,True,Eligible
+303,65,5,False,Attendance 92.2% < 95%: improve attendance
+304,77,7,True,Eligible
+305,3,3,True,Eligible
+306,18,8,False,Attendance 94.4% < 95%: improve attendance; Score 70% < 75%: retake assessment
+307,25,5,False,Attendance 45.6% < 95%: improve attendance
+308,36,6,True,Eligible
+309,49,9,False,Attendance 57.8% < 95%: improve attendance; Score 35% < 75%: retake assessment
+310,58,8,False,Attendance 85.6% < 95%: improve attendance; Score 65% < 75%: retake assessment
+311,67,7,True,Eligible
+312,75,5,False,Attendance 93.3% < 95%: improve attendance
+313,4,4,False,Attendance 93.3% < 95%: improve attendance; Score 65% < 75%: retake assessment
+314,14,4,True,Eligible
+315,24,4,False,Attendance 88.9% < 95%: improve attendance
+316,33,3,False,Score 65% < 75%: retake assessment
+317,45,5,True,Eligible
+318,59,9,True,Eligible
+319,66,6,True,Eligible
+320,75,5,True,Eligible
+321,8,8,False,Attendance 90.0% < 95%: improve attendance
+322,18,8,True,Eligible
+323,26,6,False,Attendance 62.2% < 95%: improve attendance; Score 65% < 75%: retake assessment
+324,39,9,True,Eligible
+325,46,6,True,Eligible
+326,55,5,True,Eligible
+327,67,7,False,Attendance 94.4% < 95%: improve attendance; Score 70% < 75%: retake assessment
+328,74,4,False,Attendance 80.0% < 95%: improve attendance
+329,9,9,False,Attendance 55.6% < 95%: improve attendance; Score 60% < 75%: retake assessment
+330,16,6,True,Eligible
+331,25,5,False,Attendance 87.8% < 95%: improve attendance; Score 60% < 75%: retake assessment
+332,37,7,True,Eligible
+333,45,5,False,Attendance 90.0% < 95%: improve attendance
+335,65,5,True,Eligible
+336,74,4,True,Eligible
+337,9,9,False,Attendance 87.8% < 95%: improve attendance
+338,15,5,False,Attendance 92.2% < 95%: improve attendance; Score 55% < 75%: retake assessment
+339,28,8,True,Eligible
+340,37,7,False,Attendance 82.2% < 95%: improve attendance; Score 70% < 75%: retake assessment
+341,45,5,True,Eligible
+342,54,4,False,Attendance 54.4% < 95%: improve attendance; Score 55% < 75%: retake assessment
+343,64,4,True,Eligible
+344,77,7,False,Attendance 92.2% < 95%: improve attendance
+345,3,3,False,Attendance 44.4% < 95%: improve attendance; Score 65% < 75%: retake assessment
+346,19,9,False,Score 70% < 75%: retake assessment
+347,29,9,False,Attendance 90.0% < 95%: improve attendance
+348,33,3,True,Eligible
+349,44,4,False,Score 70% < 75%: retake assessment
+350,54,4,False,Score 55% < 75%: retake assessment
+351,65,5,False,Attendance 81.1% < 95%: improve attendance
+352,75,5,True,Eligible
+353,5,5,False,Score 55% < 75%: retake assessment
+354,14,4,False,Attendance 94.4% < 95%: improve attendance; Score 60% < 75%: retake assessment
+355,23,3,False,Attendance 93.3% < 95%: improve attendance
+356,33,3,True,Eligible
+357,45,5,True,Eligible
+358,53,3,True,Eligible
+359,69,9,False,Score 60% < 75%: retake assessment
+360,76,6,True,Eligible
+361,7,7,False,Attendance 80.0% < 95%: improve attendance; Score 55% < 75%: retake assessment
+362,17,7,False,Attendance 92.2% < 95%: improve attendance
+363,25,5,True,Eligible
+364,38,8,False,Attendance 67.8% < 95%: improve attendance; Score 70% < 75%: retake assessment
+365,44,4,False,Score 70% < 75%: retake assessment
+366,57,7,True,Eligible
+367,63,3,False,Attendance 92.2% < 95%: improve attendance
+368,79,9,False,Attendance 61.1% < 95%: improve attendance; Score 65% < 75%: retake assessment
+369,6,6,True,Eligible
+370,14,4,False,Attendance 51.1% < 95%: improve attendance; Score 50% < 75%: retake assessment
+371,23,3,False,Attendance 85.6% < 95%: improve attendance; Score 70% < 75%: retake assessment
+372,36,6,False,Attendance 74.4% < 95%: improve attendance; Score 65% < 75%: retake assessment
+373,49,9,False,Attendance 86.7% < 95%: improve attendance; Score 40% < 75%: retake assessment
+374,57,7,False,Attendance 57.8% < 95%: improve attendance; Score 70% < 75%: retake assessment
+375,67,7,True,Eligible
+377,8,8,False,Score 55% < 75%: retake assessment
+378,18,8,True,Eligible
+379,26,6,False,Attendance 91.1% < 95%: improve attendance
+380,38,8,True,Eligible
+381,46,6,True,Eligible
+382,59,9,False,Score 65% < 75%: retake assessment
+383,69,9,False,Attendance 45.6% < 95%: improve attendance; Score 60% < 75%: retake assessment
+384,74,4,False,Score 70% < 75%: retake assessment
+385,5,5,False,Attendance 90.0% < 95%: improve attendance
+386,16,6,False,Attendance 87.8% < 95%: improve attendance
+387,23,3,False,Attendance 94.4% < 95%: improve attendance
+388,36,6,False,Attendance 93.3% < 95%: improve attendance
+389,44,4,False,Score 55% < 75%: retake assessment
+390,53,3,False,Attendance 84.4% < 95%: improve attendance; Score 70% < 75%: retake assessment
+391,68,8,False,Attendance 47.8% < 95%: improve attendance; Score 50% < 75%: retake assessment
+392,75,5,True,Eligible
+393,3,3,False,Attendance 76.7% < 95%: improve attendance; Score 65% < 75%: retake assessment
+394,15,5,False,Attendance 93.3% < 95%: improve attendance
+395,24,4,False,Attendance 81.1% < 95%: improve attendance; Score 45% < 75%: retake assessment
+396,37,7,True,Eligible
+397,43,3,True,Eligible
+398,55,5,True,Eligible
+399,65,5,True,Eligible
+400,78,8,False,Attendance 63.3% < 95%: improve attendance; Score 40% < 75%: retake assessment
+401,7,7,True,Eligible
+402,17,7,False,Score 65% < 75%: retake assessment
+403,23,3,False,Attendance 65.6% < 95%: improve attendance
+404,38,8,False,Attendance 52.2% < 95%: improve attendance; Score 55% < 75%: retake assessment
+405,47,7,False,Score 65% < 75%: retake assessment
+406,53,3,True,Eligible
+407,69,9,False,Attendance 63.3% < 95%: improve attendance
+408,74,4,True,Eligible
+410,15,5,False,Attendance 87.8% < 95%: improve attendance; Score 70% < 75%: retake assessment
+411,26,6,False,Attendance 52.2% < 95%: improve attendance; Score 60% < 75%: retake assessment
+413,46,6,True,Eligible
+414,54,4,True,Eligible
+415,69,9,False,Score 70% < 75%: retake assessment
+416,75,5,False,Score 70% < 75%: retake assessment
+417,3,3,False,Attendance 92.2% < 95%: improve attendance; Score 70% < 75%: retake assessment
+419,25,5,True,Eligible
+420,39,9,True,Eligible
+421,47,7,False,Attendance 43.3% < 95%: improve attendance; Score 70% < 75%: retake assessment
+422,56,6,True,Eligible
+423,69,9,False,Attendance 93.3% < 95%: improve attendance; Score 65% < 75%: retake assessment
+424,77,7,True,Eligible
+425,7,7,False,Attendance 94.4% < 95%: improve attendance; Score 60% < 75%: retake assessment
+426,13,3,False,Attendance 91.1% < 95%: improve attendance
+427,27,7,True,Eligible
+428,36,6,True,Eligible
+429,44,4,True,Eligible
+430,56,6,False,Attendance 91.1% < 95%: improve attendance
+431,66,6,True,Eligible
+432,77,7,False,Attendance 86.7% < 95%: improve attendance; Score 40% < 75%: retake assessment
+433,6,6,False,Attendance 90.0% < 95%: improve attendance
+434,15,5,True,Eligible
+435,24,4,False,Attendance 58.9% < 95%: improve attendance; Score 55% < 75%: retake assessment
+436,36,6,False,Score 60% < 75%: retake assessment
+437,44,4,False,Score 70% < 75%: retake assessment
+438,55,5,False,Attendance 94.4% < 95%: improve attendance
+439,65,5,True,Eligible
+440,75,5,False,Attendance 86.7% < 95%: improve attendance; Score 60% < 75%: retake assessment
+441,8,8,True,Eligible
+442,16,6,False,Attendance 91.1% < 95%: improve attendance; Score 70% < 75%: retake assessment
+443,27,7,True,Eligible
+444,33,3,True,Eligible
+445,45,5,True,Eligible
+446,59,9,False,Attendance 92.2% < 95%: improve attendance
+447,69,9,False,Attendance 92.2% < 95%: improve attendance
+448,78,8,False,Attendance 84.4% < 95%: improve attendance; Score 60% < 75%: retake assessment
+449,5,5,True,Eligible
+450,17,7,True,Eligible
+451,24,4,True,Eligible
+452,37,7,False,Attendance 43.3% < 95%: improve attendance; Score 70% < 75%: retake assessment
+453,44,4,False,Attendance 93.3% < 95%: improve attendance
+454,58,8,False,Attendance 90.0% < 95%: improve attendance
+455,63,3,True,Eligible
+456,79,9,True,Eligible
+457,8,8,False,Attendance 64.4% < 95%: improve attendance; Score 70% < 75%: retake assessment
+458,17,7,True,Eligible
+459,29,9,True,Eligible
+460,39,9,True,Eligible
+461,48,8,True,Eligible
+462,54,4,False,Attendance 42.2% < 95%: improve attendance; Score 50% < 75%: retake assessment
+463,67,7,False,Score 65% < 75%: retake assessment
+464,78,8,False,Attendance 92.2% < 95%: improve attendance
+465,4,4,True,Eligible
+466,18,8,False,Attendance 94.4% < 95%: improve attendance
+467,23,3,False,Attendance 91.1% < 95%: improve attendance
+468,33,3,False,Attendance 78.9% < 95%: improve attendance; Score 70% < 75%: retake assessment
+469,43,3,True,Eligible
+470,55,5,False,Attendance 92.2% < 95%: improve attendance
+471,66,6,True,Eligible
+472,73,3,False,Score 70% < 75%: retake assessment
+473,5,5,True,Eligible
+474,19,9,True,Eligible
+475,28,8,False,Attendance 92.2% < 95%: improve attendance
+476,39,9,False,Score 65% < 75%: retake assessment
+477,48,8,False,Attendance 92.2% < 95%: improve attendance
+478,56,6,False,Score 65% < 75%: retake assessment
+479,63,3,False,Attendance 83.3% < 95%: improve attendance; Score 65% < 75%: retake assessment
+480,78,8,False,Attendance 92.2% < 95%: improve attendance
+481,5,5,True,Eligible
+482,14,4,True,Eligible
+483,28,8,True,Eligible
+484,35,5,False,Attendance 94.4% < 95%: improve attendance
+485,48,8,True,Eligible
+486,55,5,False,Score 70% < 75%: retake assessment
+487,66,6,False,Attendance 94.4% < 95%: improve attendance; Score 70% < 75%: retake assessment
+488,74,4,False,Attendance 93.3% < 95%: improve attendance
+489,4,4,False,Attendance 93.3% < 95%: improve attendance
+490,14,4,True,Eligible
+491,23,3,False,Attendance 85.6% < 95%: improve attendance
+492,36,6,False,Attendance 76.7% < 95%: improve attendance; Score 60% < 75%: retake assessment
+493,46,6,True,Eligible
+494,56,6,False,Attendance 88.9% < 95%: improve attendance
+495,66,6,False,Attendance 94.4% < 95%: improve attendance; Score 65% < 75%: retake assessment
+496,77,7,False,Attendance 72.2% < 95%: improve attendance; Score 60% < 75%: retake assessment
+497,7,7,False,Attendance 94.4% < 95%: improve attendance
+498,13,3,False,Score 65% < 75%: retake assessment
+499,24,4,False,Attendance 56.7% < 95%: improve attendance; Score 50% < 75%: retake assessment
+500,35,5,True,Eligible

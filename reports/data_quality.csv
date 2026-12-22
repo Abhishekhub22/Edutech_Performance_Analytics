@@ -1,0 +1,7 @@
+table,missing_rows,duplicates,invalid,clean_rows
+courses,0,0,0,8
+modules,0,0,0,80
+students,0,0,0,500
+attendance,0,0,0,45000
+assessments,0,0,0,3087
+student_progress,0,0,0,5000
